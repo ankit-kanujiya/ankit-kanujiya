@@ -43,3 +43,40 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ankit-kanaujiya-731a3b395)
 
 [![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:a96858639@gmail.com)
+
+---
+
+## 🚀 Featured Projects
+
+### ☕ Coffee Website
+A responsive coffee website built using HTML, CSS and JavaScript.
+
+### 🏥 Healthcare Website
+A healthcare web application project.
+
+### 🤖 AI Portfolio Evaluator
+An AI-powered platform for evaluating developer portfolios.
+
+---
+
+## 📚 Currently Learning
+
+- React.js
+- Python
+- Artificial Intelligence
+- Machine Learning
+- Data Structures & Algorithms
+
+---
+
+## 📈 Most Used Languages
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ankit-kanujiya&layout=compact&theme=tokyonight)
+
+---
+
+## 💡 Developer Quote
+
+![Dev Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
+
+---
